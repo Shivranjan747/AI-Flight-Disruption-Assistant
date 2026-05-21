@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-community 
+langchain-openai
+pydantic
+python-dotenv
+httpx
+tiktoken
+faiss-cpu

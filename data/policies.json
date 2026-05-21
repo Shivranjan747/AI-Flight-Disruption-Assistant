@@ -1,0 +1,34 @@
+[
+    {
+        "id": "POL-REFUND-001",
+        "text": "Passengers are eligible for a full refund if the flight is cancelled by the airline and the alternative flight offered is more than 5 hours later than the original arrival time.",
+        "metadata": {
+            "category": "refund",
+            "type": "cancellation"
+        }
+    },
+    {
+        "id": "POL-COMP-001",
+        "text": "For delays exceeding 3 hours due to factors within the airline's control (e.g., technical maintenance, crew scheduling), passengers are entitled to cash compensation based on flight distance.",
+        "metadata": {
+            "category": "compensation",
+            "type": "delay"
+        }
+    },
+    {
+        "id": "POL-COMP-002",
+        "text": "No compensation is payable for delays or cancellations caused by 'extraordinary circumstances' such as severe weather, air traffic control strikes, or security risks.",
+        "metadata": {
+            "category": "compensation",
+            "type": "extraordinary_circumstances"
+        }
+    },
+    {
+        "id": "POL-CARE-001",
+        "text": "If a delay exceeds 2 hours, passengers are entitled to meals and refreshments in reasonable relation to the waiting time, plus two telephone calls or emails.",
+        "metadata": {
+            "category": "care",
+            "type": "delay"
+        }
+    }
+]

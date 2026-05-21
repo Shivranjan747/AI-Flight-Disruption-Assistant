@@ -1,0 +1,26 @@
+{
+  "AA123": {
+    "flight_number": "AA123",
+    "status": "DELAYED",
+    "scheduled_departure": "2023-10-27T14:00:00",
+    "estimated_departure": "2023-10-27T16:30:00",
+    "delay_reason": "Technical maintenance required on landing gear",
+    "gate": "B12"
+  },
+  "UA456": {
+    "flight_number": "UA456",
+    "status": "CANCELLED",
+    "scheduled_departure": "2023-10-28T09:00:00",
+    "estimated_departure": null,
+    "delay_reason": "Severe weather conditions at destination",
+    "gate": "C4"
+  },
+  "DL789": {
+    "flight_number": "DL789",
+    "status": "ON TIME",
+    "scheduled_departure": "2023-10-29T18:00:00",
+    "estimated_departure": "2023-10-29T18:00:00",
+    "delay_reason": null,
+    "gate": "A1"
+  }
+}
